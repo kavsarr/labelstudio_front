@@ -1,0 +1,23 @@
+services:
+  fastapi-app:
+    build:
+      context: .
+      dockerfile: Dockerfile.fastapi
+    container_name: fastapi-app
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data.json:/app/data.json
+    restart: always
+
+  streamlit-app:
+    build:
+      context: .
+      dockerfile: Dockerfile.streamlit
+    container_name: streamlit-app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data.json:/app/data.json
+      - ./new_ai_keys.json:/app/new_ai_keys.json
+    restart: always
