@@ -7958,7 +7958,7 @@
         "D": "Tətbiq olunan prosedurlar gözləntilərlə gücləndirilməyib.",
         "E": "Şagirdlərin davranışları məktəb psixoloqları ilə müzakirə olunmayıb.",
         "true_answer_corrected": "B",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ"
@@ -8530,7 +8530,7 @@
         "D": "Müəllim məsələyə reaktiv yanaşmayıb.",
         "E": "Şagirdlər diqqətsizlikdən bu davranışa yol verir.",
         "true_answer_corrected": "B",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ",
@@ -8656,7 +8656,7 @@
         "D": "Prosedur şagirdlərə öyrədilən zaman qiymətləndirmə strategiyalarından istifadə olunmayıb.",
         "E": "Valideynlərin sinif fəaliyyətlərinə qatılması üçün şərait yaradılmayıb.",
         "true_answer_corrected": "A",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ",
@@ -11617,7 +11617,7 @@
         "D": "Müəllim şagirdlərdə problem həll etmə bacarığını formalaşdırmaqla bu məsələni həll edə bilər.",
         "E": "Müəllim sinifdə müxtəlif mövzularda müzakirələr təşkil etməklə verilmiş problemi aradan qaldıra bilər.",
         "true_answer_corrected": "C",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ",
@@ -14981,7 +14981,7 @@
         "D": "Müəllim şagirdlərə dərsin məqsədini elan edib, şagirdlərin anlayıb-anlamadıqlarını yoxlamayıb.",
         "E": "Müəllim şagirdlərə əməkdaşlıq şəraitində işləməyin onların akademik nəticələrinin yüksəlməsinə təsir edəcəyini izah etməyib.",
         "true_answer_corrected": "D",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ"
@@ -24254,7 +24254,7 @@
         "D": "Müəllim təlim prosesində şagirdlərin daha çox müşahidə apara biləcəkləri situasiyaları hazırlayıb fikirlərini qeyd etmələrini təşviq edə bilər.",
         "E": "Müşahidə bacarığının formalaşdırılması üçün müəllim hər dərs şagirdlərə bu bacarığa yiyələnməyin vacibliyi ilə bağlı tövsiyələr verə bilər.",
         "true_answer_corrected": "E",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ",
@@ -24295,7 +24295,7 @@
         "D": "",
         "E": "",
         "true_answer_corrected": "D",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ",
@@ -24337,7 +24337,7 @@
         "D": "",
         "E": "",
         "true_answer_corrected": "A",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ",
@@ -24566,7 +24566,7 @@
         "D": "Müəllim qiymətləndirmə rubrikasını şagirdlərə təqdim etməyib — Dərsin əvvəlində şagirdlərə rubrika təqdim edilməlidir ki, şagirdlər öz fəaliyyətlərini oradakı tələblərə uyğun qura bilsinlər.",
         "E": "Müəllim şagirdlərin meyl və maraqlarını nəzərə almayıb — Şagirdlərin tələbatını nəzərə almaq üçün müəllimin layihə əsaslı öyrənmə modelindən istifadə etməsi lazımdır.",
         "true_answer_corrected": "D",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ",
@@ -26073,7 +26073,7 @@
         "D": "",
         "E": "",
         "true_answer_corrected": "C",
-        "question_type": "Problem Həll Etmə",
+        "question_type": "Situasiya",
         "quality_check": "Yararlı",
         "where_to_use": [
             "Formativ",

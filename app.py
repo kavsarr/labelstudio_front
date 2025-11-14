@@ -27,11 +27,12 @@ else:
     df = pd.DataFrame(filtered_data)
     df["rating"] = pd.to_numeric(df["rating"], errors="coerce").astype(int)
 
+    st.metric(label="Total Questions", value=len(df), delta=len(df)-30)
+
     default_question_types = [
         'Aiddir / Aid Deyil',
         'Anlayışı Müəyyən Etmə',
         'Doğru / Yanlış',
-        'Problem Həll Etmə',
         'Situasiya',
         'Standard',
         'Uyğunlaşma'
@@ -76,4 +77,26 @@ else:
 
     # Full data table
     st.subheader("All Data Rows")
+
+    desired_order = [
+        "question_body",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "true_answer_corrected",
+        "answer_explanation",
+        "question_type",
+        "rating",
+        "where_to_use",
+        "quality_check",
+        "project",
+        "id",
+        "ai_key",
+        "ai_key_new"
+    ]
+
+    df = df[[col for col in desired_order if col in df.columns]]
+
     st.dataframe(df)
